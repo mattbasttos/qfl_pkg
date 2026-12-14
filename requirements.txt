@@ -1,0 +1,12 @@
+# Dependências do projeto qfl-innetwork
+#
+# IMPORTANTE: o NetSquid NÃO está listado aqui de propósito.
+# Ele exige conta gratuita em https://netsquid.org e é instalado à parte:
+#   python -m pip install --extra-index-url https://pypi.netsquid.org netsquid
+#
+# O NetSquid ainda depende do NumPy 1.x. Por isso o NumPy fica em 1.26.4 e as
+# bibliotecas que já exigem NumPy 2 ficam limitadas (pandas 3.x exige NumPy 2).
+numpy==1.26.4
+pandas>=2.0,<3
+pennylane>=0.44
+matplotlib>=3.7
